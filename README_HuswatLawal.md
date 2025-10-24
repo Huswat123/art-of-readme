@@ -9,7 +9,7 @@
 
 # My Sample README file
 
-## My Circle Tracker
+## My Cycle Tracker
 This is a simple app that helps me keep track of my mentrual cycle. 
 
 
